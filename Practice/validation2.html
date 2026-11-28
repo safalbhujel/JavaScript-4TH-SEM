@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Form Submission</h2>
+    <form action="submitted.html" onsubmit="return validateForm()">
+
+        Name: <br> <input type="text" name="name" id="name"><br>
+        Phone: <br> <input type="tel" name="phone" id="phone"><br>
+        Email: <br> <input type="email" name="email" id="email"><br>
+        Password: <br> <input type="password" name="password" id="password"><br>
+        Confirm Password: <br> <input type="password" name="cpass" id="cpass"><br><br>
+
+        <input type="submit" id="submit" value="Submit Form">
+    </form>
+
+    <script>
+
+        function validateForm() {
+            var returnValue = true;
+
+            var name = document.getElementById("name").value;
+            var phone = document.getElementById("phone").value;
+            var email = document.getElementById("email").value;
+            var password = document.getElementById("password").value;
+            var cpassword = document.getElementById("cpass").value;
+
+            if (name == ("") || email == ("") || phone == ("") || password == ("") || cpassword == ("")) {
+                alert("Please fill all the fields.");
+                return returnValue = false;
+            }
+            if (name.length < 3) {
+                alert("Name must be at least 3 characters.");
+                return returnValue = false;
+            }
+            if (phone.length != 10 || isNaN(phone)) {
+                alert("Please enter a valid 10 digit number.")
+            }
+            var passwordPattern = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$/;
+
+            if (!passwordPattern.test(password)) {
+                alert("Password must be at least 8 characters long and contain at least one letter and one number.");
+                return returnValue = false;
+            }
+            if(cpass !== password){
+                alert("Password must be matched.")
+                return returnValue = false;
+            }
+            return returnValue;
+        }
+    </script>
+
+</body>
+
+</html>

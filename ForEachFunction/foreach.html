@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+</head>
+<style>
+    h2 {
+        color: blue;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 20px;
+        font-weight: bold;
+    }
+</style>
+
+<body>
+    <h2>For Each Function Example</h2>
+    <h2>Sum of Array Elements</h2>
+    <script>
+        //For each function doesn't return any value. It is used to iterate over an array and perform a function on each element of the array.
+        var nums = [13, 25, 35, 42, 50];
+        var count = 0;
+
+        nums.forEach(function (num) {
+            count += num;
+        });
+
+        console.log("Sum of all numbers in the array: " + count);
+
+    </script>
+</body>
+
+</html>
