@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arrow Function JS</title>
+  </head>
+  <script>
+    //Single parameter Arrow Function
+
+    const square = (x) => x * x;
+    const num = 9;
+    const result = square(num);
+    console.log(`The square of ${num} is ${result}`);
+
+    //Multiple Parameter Arrow Function
+
+    const sum = (a, b) => a + b;
+    const x = 9;
+    const y = 91;
+    const add = sum(x, y);
+    console.log(`The sum  of ${x} and ${y} is ${add}`);
+
+    //or
+
+    const hello = (name, age) => {
+      console.log(`Hello ${name}`);
+      console.log(`You are ${age} years old `);
+    };
+
+    hello("safal", 20);
+
+    // no parameters
+    const sayHello = () => "Hello! Safal How are you ";
+    console.log(sayHello());
+  </script>
+
+  <body>
+    <h1>WELCOME TO ARROW FUNCTION</h1>
+  </body>
+</html>
